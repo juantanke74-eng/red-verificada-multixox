@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12060b">
+  <title>Oasisnet</title>
+
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window,document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1951989998815339');
+  fbq('track','PageView');
+  fbq('track','ViewContent');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1951989998815339&ev=PageView&noscript=1">
+  </noscript>
+
+  <style>
+    *{box-sizing:border-box}
+    html,body{margin:0;min-height:100%;background:#12060b;font-family:Arial,Helvetica,sans-serif}
+    body{display:flex;justify-content:center;overflow-x:hidden}
+    .landing{position:relative;width:min(100vw,560px);min-height:100svh;background:#12060b;overflow:hidden;box-shadow:0 0 42px rgba(0,0,0,.45)}
+    .hero{display:block;width:100%;height:auto}
+    .cta-wrap{position:fixed;z-index:10;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(90vw,470px)}
+    .cta{position:relative;display:flex;align-items:center;justify-content:center;gap:13px;width:100%;min-height:80px;padding:17px 26px;border-radius:999px;border:2px solid rgba(255,218,92,.95);color:#fff;text-decoration:none;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,.22),transparent 32%),linear-gradient(180deg,#38e27b 0%,#17bf5d 53%,#079248 100%);box-shadow:0 8px 0 rgba(4,82,36,.92),0 12px 28px rgba(0,0,0,.45),0 0 28px rgba(36,255,137,.55),inset 0 0 0 2px rgba(255,255,255,.12);overflow:hidden;animation:pulse 1.65s ease-in-out infinite}
+    .cta::before{content:"";position:absolute;top:-45%;left:-40%;width:34%;height:200%;transform:rotate(18deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.58),transparent);animation:shine 2.5s linear infinite;pointer-events:none}
+    .icon{width:40px;height:40px;flex:0 0 auto;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35))}
+    .copy strong{display:block;font-size:clamp(23px,5.6vw,35px);line-height:1;font-weight:900;font-style:italic;text-transform:uppercase;text-shadow:0 2px 3px rgba(0,0,0,.35)}
+    .copy small{display:block;margin-top:6px;font-size:clamp(13px,3vw,17px);font-weight:700;opacity:.96}
+    @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+    @keyframes shine{0%{left:-40%}100%{left:125%}}
+    @media (min-width:700px){.cta-wrap{position:absolute}}
+  </style>
+</head>
+<body>
+  <main class="landing">
+    <img class="hero" src="principal.png" alt="Oasisnet">
+    <div class="cta-wrap">
+      <a id="wppBtn" class="cta"
+         href="https://www.linkify.com.ar/api/soporte?id=c7gbhr"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Hablar por WhatsApp">
+        <svg class="icon" viewBox="0 0 32 32" aria-hidden="true">
+          <path fill="white" d="M19.11 17.44c-.26-.13-1.52-.75-1.75-.83-.23-.09-.4-.13-.57.13-.17.26-.66.83-.81 1-.15.17-.3.2-.56.07-.26-.13-1.08-.4-2.06-1.27-.76-.68-1.27-1.52-1.42-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.45.13-.15.17-.26.26-.43.09-.17.04-.33-.02-.46-.07-.13-.57-1.38-.78-1.9-.2-.48-.41-.42-.57-.43l-.49-.01c-.17 0-.44.06-.67.33-.23.26-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.77 2.7 4.29 3.79.6.26 1.06.41 1.42.53.6.19 1.15.16 1.58.1.48-.07 1.52-.62 1.73-1.22.21-.6.21-1.11.15-1.22-.06-.11-.23-.17-.49-.3z"/>
+          <path fill="white" d="M16 3C8.83 3 3 8.63 3 15.57c0 2.46.75 4.75 2.03 6.67L4 29l6.98-1.96A13.2 13.2 0 0 0 16 28c7.17 0 13-5.63 13-12.57C29 8.63 23.17 3 16 3zm0 22.65c-2.04 0-3.95-.56-5.58-1.52l-.4-.24-4.14 1.16 1.2-3.92-.27-.39a10.46 10.46 0 0 1-1.73-5.69C5.08 9.9 10.02 5.3 16 5.3s10.92 4.6 10.92 10.35S21.98 25.65 16 25.65z"/>
+        </svg>
+        <span class="copy">
+          <strong>Hablá por WhatsApp</strong>
+          <small>Atención rápida • Tocá acá</small>
+        </span>
+      </a>
+    </div>
+  </main>
+  <script>
+    document.getElementById('wppBtn').addEventListener('click',function(){
+      if(typeof window.fbq==='function'){
+        try{
+          fbq('track','Lead');
+          fbq('track','Contact');
+        }catch(e){}
+      }
+    });
+  </script>
+</body>
+</html>
